@@ -1,0 +1,20 @@
+[workspace]
+resolver = "3"
+members = ["crates/metropolis"]
+
+[workspace.package]
+edition = "2024"
+rust-version = "1.98.0"
+version = "0.1.0"
+license = "MIT"
+authors = ["Andreas Schaeffer <hanack@nooblounge.net>"]
+repository = "https://github.com/smearor/metropolis-rs"
+homepage = "https://smearor.io/"
+
+[profile.dev]
+opt-level = 0
+
+[profile.release]
+opt-level = 3
+lto = true
+strip = "symbols"

@@ -1,0 +1,37 @@
+[package]
+name = "metropolis"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+authors.workspace = true
+repository.workspace = true
+homepage.workspace = true
+description = "The Metropolis typeface as embedded font assets for the Smearor ecosystem - 18 OpenType variants behind `EmbeddedFont` tables."
+
+[features]
+default = []
+# every bundled variant
+all = ["black", "black-italic", "bold", "bold-italic", "extra-bold", "extra-bold-italic", "extra-light", "extra-light-italic", "light", "light-italic", "medium", "medium-italic", "regular", "regular-italic", "semi-bold", "semi-bold-italic", "thin", "thin-italic"]
+# the design-system core set (`METROPOLIS`): regular + medium + bold
+core = ["regular", "medium", "bold"]
+black = []
+black-italic = []
+bold = []
+bold-italic = []
+extra-bold = []
+extra-bold-italic = []
+extra-light = []
+extra-light-italic = []
+light = []
+light-italic = []
+medium = []
+medium-italic = []
+regular = []
+regular-italic = []
+semi-bold = []
+semi-bold-italic = []
+thin = []
+thin-italic = []
+
+[dependencies]
