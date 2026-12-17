@@ -85,7 +85,7 @@ dependencies = [
 [[package]]
 name = "smearor-commons-font"
 version = "0.1.0"
-source = "git+https://github.com/smearor/smearor-commons#1c72812f8191e159d604222ba152f383b69802e2"
+source = "git+https://github.com/smearor/smearor-commons#c2e027e129985866c182a98bf75734de5b449d2c"
 dependencies = [
  "ab_glyph",
  "serde",
@@ -96,7 +96,7 @@ dependencies = [
 [[package]]
 name = "smearor-commons-geometry"
 version = "0.1.0"
-source = "git+https://github.com/smearor/smearor-commons#1c72812f8191e159d604222ba152f383b69802e2"
+source = "git+https://github.com/smearor/smearor-commons#c2e027e129985866c182a98bf75734de5b449d2c"
 dependencies = [
  "ab_glyph",
  "serde",

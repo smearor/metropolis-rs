@@ -9,6 +9,7 @@
 //! Unlicense) and upstream at <https://github.com/dw5/Metropolis>.
 
 pub use smearor_commons_font::EmbeddedFont;
+pub use smearor_commons_font::EmbeddedFonts;
 
 /// `Metropolis-Black.otf` - black weight.
 #[cfg(feature = "black")]
@@ -139,11 +140,11 @@ pub const METROPOLIS_THIN_ITALIC: EmbeddedFont = EmbeddedFont {
 /// The Smearor design-system core set - regular for card text,
 /// medium and bold for rendered table text.
 #[cfg(feature = "core")]
-pub const METROPOLIS: &[EmbeddedFont] = &[METROPOLIS_REGULAR, METROPOLIS_MEDIUM, METROPOLIS_BOLD];
+pub const METROPOLIS: EmbeddedFonts = EmbeddedFonts::new(&[METROPOLIS_REGULAR, METROPOLIS_MEDIUM, METROPOLIS_BOLD]);
 
 /// All 18 bundled variants, thin to black italic.
 #[cfg(feature = "all")]
-pub const METROPOLIS_ALL: &[EmbeddedFont] = &[
+pub const METROPOLIS_ALL: EmbeddedFonts = EmbeddedFonts::new(&[
     METROPOLIS_BLACK,
     METROPOLIS_BLACK_ITALIC,
     METROPOLIS_BOLD,
@@ -162,4 +163,4 @@ pub const METROPOLIS_ALL: &[EmbeddedFont] = &[
     METROPOLIS_SEMIBOLD_ITALIC,
     METROPOLIS_THIN,
     METROPOLIS_THIN_ITALIC,
-];
+]);
