@@ -35,3 +35,4 @@ thin = []
 thin-italic = []
 
 [dependencies]
+smearor-commons-font.workspace = true

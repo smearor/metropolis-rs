@@ -8,15 +8,7 @@
 //! The font is public domain (`assets/FONT-LICENSE.txt`, the
 //! Unlicense) and upstream at <https://github.com/dw5/Metropolis>.
 
-/// A named embedded font file - `name` is the on-disk file name a
-/// consumer extracts to its font cache, `bytes` the font data.
-#[derive(Debug, Clone, Copy)]
-pub struct EmbeddedFont {
-    /// The on-disk file name (e.g. `"Metropolis-Regular.otf"`).
-    pub name: &'static str,
-    /// The font file contents (`include_bytes!` form).
-    pub bytes: &'static [u8],
-}
+pub use smearor_commons_font::EmbeddedFont;
 
 /// `Metropolis-Black.otf` - black weight.
 #[cfg(feature = "black")]

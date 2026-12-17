@@ -2,6 +2,9 @@
 resolver = "3"
 members = ["crates/metropolis"]
 
+[workspace.dependencies]
+smearor-commons-font = { git = "https://github.com/smearor/smearor-commons" }
+
 [workspace.package]
 edition = "2024"
 rust-version = "1.98.0"
